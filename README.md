@@ -4,6 +4,15 @@ A simple Java-based console banking system that allows customers to create accou
 
 ---
 
+## 📄 Software Requirements Specification (SRS)
+
+A detailed **Software Requirements Specification (SRS)** document is included with this project.
+
+- 📁 **File Name**: `BankSystem.docx`
+- 📍 **Location**: Project root directory
+
+> 📌 Please refer to `BankSystem.docx` for a complete understanding of the system before modifying or reviewing the code.
+
 ## 📋 Features
 
 - ✅ **Sign Up (Account Creation)**
